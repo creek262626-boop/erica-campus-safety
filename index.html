@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>한양대ERICA 캠퍼스 종합 안전 시스템</title>
+<link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hero">
+  <div class="photo">
+    <div class="slides" id="slides"></div>
+    <svg class="exit" viewBox="0 0 720 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path fill="#fff" d="M400 130h400v640H400z"/>
+      <g transform="translate(40 190) scale(2.35)"><path id="man" d="M120,56a32,32,0,1,1,32,32A32,32,0,0,1,120,56Zm103.28,74.08a8,8,0,0,0-10.6-4c-.25.12-26.71,10.72-72.18-20.19-52.29-35.54-88-7.77-89.51-6.57a8,8,0,1,0,10,12.48c.26-.21,25.12-19.5,64.07,3.27-4.25,13.35-12.76,31.82-25.25,47-18.56,22.48-41.11,32.56-67,30A8,8,0,0,0,31.2,208a92.29,92.29,0,0,0,9.34.47c27.38,0,52-12.38,71.63-36.18.57-.69,1.14-1.4,1.69-2.1C133.31,175.29,168,190.3,168,232a8,8,0,0,0,16,0c0-24.65-10.08-45.35-29.15-59.86a104.29,104.29,0,0,0-31.31-15.81A169.31,169.31,0,0,0,139,124c26.14,16.09,46.84,20,60.69,20,12.18,0,19.06-3,19.67-3.28A8,8,0,0,0,223.28,130.08Z"/></g>
+    </svg>
+  </div>
+  <div class="panel">
+    <div class="blur" id="blur"></div>
+    <nav aria-label="주요 메뉴"><a href="#systems">업무 찾기</a><a href="#notice">공지</a><a href="#contact">담당자</a></nav>
+    <h1>한양대ERICA 캠퍼스<br>종합 안전 시스템</h1>
+    <ul class="tiles" id="tiles"></ul>
+    <section class="call" aria-labelledby="callTitle"><h2 id="callTitle">긴급 연락처</h2><ul id="contacts"></ul></section>
+  </div>
+</div>
+<main>
+  <section class="systems" id="systems">
+    <div class="side">
+      <h2>업무 찾기</h2>
+      <div id="fields" role="group" aria-label="분야 선택"></div>
+    </div>
+    <div class="list">
+      <div class="search">
+        <input id="q" type="search" aria-label="업무 시스템 검색" placeholder="소화기, 화학물질, AED" autocomplete="off">
+        <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></svg>
+      </div>
+      <p id="count" aria-live="polite"></p><div id="cards"></div></div>
+  </section>
+  <div class="info">
+    <section id="notice"><h2>공지</h2><div id="notices"></div></section>
+    <section id="contact"><h2>담당자</h2><table><tbody id="staff"></tbody></table></section>
+  </div>
+</main>
+<footer>한양대학교 ERICA 캠퍼스안전팀<p id="credits"></p></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
